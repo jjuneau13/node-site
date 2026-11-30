@@ -5,7 +5,6 @@ const fs = require("node:fs");
 const server = http.createServer((req, res) => {
   const { url } = req;
   res.writeHead(200, { "Content-Type": "text/html" });
-  console.log(url);
   if (url == "/about") {
     fs.readFile("./about.html", "utf8", (err, data) => {
       if (err) {
